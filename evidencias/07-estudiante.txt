@@ -1,6 +1,7 @@
 Asistencia a tutorías
 Mis registros
-TU-18 · 2026-12-08 · Introducción a PHP
+Introducción a PHP
+TU-18 · 2026-12-08
 Presente
 
 Consulta SQL posterior

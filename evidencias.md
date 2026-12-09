@@ -1,5 +1,5 @@
 # Pruebas del Caso 07
-Versión del código probada en todas las filas: commit `92e89a0`. Se usó Chromium con PHP 8.4 y MariaDB 11.8. Las salidas enlazadas contienen el texto de la pantalla y la consulta posterior de la base. Las cuentas y los nombres son ficticios. Para repetir la secuencia, comienza con los datos iniciales de los dos archivos SQL.
+Versión del código probada en todas las filas: commit `5ec973a`. Se usó Chromium con PHP 8.4 y MariaDB 11.8. Las salidas enlazadas contienen el texto de la pantalla y la consulta posterior de la base. Las cuentas y los nombres son ficticios. Para repetir la secuencia, comienza con los datos iniciales de los dos archivos SQL.
 
 | RF y cuenta | Pasos | Resultado esperado | Resultado observado y estado posterior |
 |---|---|---|---|

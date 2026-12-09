@@ -1,12 +1,18 @@
 # Caso 07 · Asistencia a tutorías
 Taller de Programación Web · IESTP Benjamín Franklin
 
-## Abrir el proyecto en Windows
-1. Extrae el ZIP con clic derecho → **Extraer todo**. Copia la carpeta **tutorias** dentro de C:\xampp\htdocs. Comprueba que exista C:\xampp\htdocs\tutorias\public\index.php.
-2. En XAMPP Control Panel pulsa **Start** junto a **Apache** y **MySQL**. Usa PHP 8.0 o superior con PDO MySQL.
-3. Abre http://localhost/phpmyadmin. En **Importar**, elige **sql/01_esquema.sql** y pulsa **Importar**. Repite con **sql/02_datos.sql**. Haz esto una sola vez en una base nueva. Si ya existe una instalación con datos, consérvala.
-4. Abre http://localhost/tutorias/public/. En una instalación típica de XAMPP, el ejemplo ya usa la cuenta local root sin clave. Si tu MySQL usa otra clave o puerto, copia **config/ejemplo.php** como **config/local.php** y ajusta esa copia.
-5. Entra con **marco** y la clave **Tutoria07**. Deben aparecer TU-18, Ana y Luis, con el total en cero. Composer declara los requisitos del entorno. La aplicación funciona sin descargar paquetes adicionales.
+## Abrir el proyecto en Laragon
+1. Extrae el ZIP. En Laragon, pulsa **Root** y coloca allí la carpeta **tutorias**. En la instalación habitual queda en `C:\laragon\www\tutorias`.
+2. Inicia **Apache** y **MySQL**. Abre la carpeta **tutorias** en Visual Studio Code.
+3. Si es tu primera instalación, abre **Terminal → Nueva terminal** y escribe `cmd` si empieza por PS. Confirma el nombre de la carpeta de MySQL en `C:\laragon\bin\mysql`. Sustituye `CARPETA_MYSQL` en estos comandos y ejecútalos en orden.
+
+```cmd
+"C:\laragon\bin\mysql\CARPETA_MYSQL\bin\mysql.exe" -h 127.0.0.1 -P 3306 -u root < "sql\01_esquema.sql"
+"C:\laragon\bin\mysql\CARPETA_MYSQL\bin\mysql.exe" -h 127.0.0.1 -P 3306 -u root < "sql\02_datos.sql"
+```
+
+4. Si ya instalaste el proyecto, usa la base existente. Para actualizar solo el diseño, copia encima **public/estilos.css** y **vistas/pagina.php**.
+5. Abre http://localhost/tutorias/public/. Entra con **marco** y la clave **Tutoria07**. Si MySQL usa otra clave o puerto, ajusta una copia de **config/ejemplo.php** guardada como **config/local.php**.
 
 | Cuenta de práctica | Qué puedes ver |
 |---|---|

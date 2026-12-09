@@ -6,20 +6,21 @@ Mis sesiones
 TU-18 · 2026-12-08
 TU-18 · 2026-12-08
 Introducción a PHP
-
 Sesión cerrada
-
-Estudiantes habilitados
-E-101 · Ana Torres
-Presente
-E-102 · Luis Flores
-Sin marca
-Listado de asistentes
-TU-18 · 2026-12-08
 
 Total de presentes: 1
 
-E-101 · Ana Torres
+Estudiantes habilitados
+Ana Torres
+E-101
+Presente
+Luis Flores
+E-102
+Sin marca
+Listado de asistentes
+TU-18 · 2026-12-08
+Ana Torres
+E-101
 
 Consulta SQL posterior
 id	abierta	estudiante_id	presente

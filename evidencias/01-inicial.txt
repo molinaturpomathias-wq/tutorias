@@ -3,24 +3,24 @@ Mis sesiones
 TU-18 · 2026-12-08
 TU-18 · 2026-12-08
 Introducción a PHP
-
 Sesión abierta
-
-Estudiantes habilitados
-E-101 · Ana Torres
-Sin marca
-E-102 · Luis Flores
-Sin marca
-Código de estudiante
-Marcar presente
-Listado de asistentes
-TU-18 · 2026-12-08
 
 Total de presentes: 0
 
-Aún no hay asistencias registradas.
-
+Estudiantes habilitados
+Código de estudiante
+Marcar presente
+Ana Torres
+E-101
+Sin marca
+Luis Flores
+E-102
+Sin marca
 Cerrar tutoría
+Listado de asistentes
+TU-18 · 2026-12-08
+
+Aún no hay asistencias registradas.
 
 Consulta SQL posterior
 id	abierta	estudiante_id	presente
