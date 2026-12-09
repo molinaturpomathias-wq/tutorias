@@ -1,0 +1,9 @@
+{
+    "name": "taller/asistencia-tutorias",
+    "description": "Registro de asistencia a tutorías del Caso 07",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "ext-pdo_mysql": "*"
+    }
+}
