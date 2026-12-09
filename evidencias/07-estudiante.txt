@@ -1,0 +1,10 @@
+Asistencia a tutorías
+Mis registros
+TU-18 · 2026-12-08 · Introducción a PHP
+Presente
+
+Consulta SQL posterior
+id	abierta	estudiante_id	presente
+TU-18	0	E-101	1
+TU-18	0	E-102	0
+TU-19	1	E-103	0

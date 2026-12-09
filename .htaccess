@@ -1,0 +1,6 @@
+Options -Indexes
+RewriteEngine On
+RewriteRule ^(?:\.git|config|src|sql|vistas|evidencias)(?:/|$) - [F,L,NC]
+<FilesMatch "^(?:composer\.(?:json|lock)|LEEME\.md|evidencias\.md|\.gitignore)$">
+    Require all denied
+</FilesMatch>

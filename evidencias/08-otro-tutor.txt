@@ -1,0 +1,14 @@
+Asistencia a tutorías
+
+Solo el tutor a cargo puede modificar esta sesión.
+
+Mis sesiones
+TU-19 · 2026-12-09
+
+No hay una sesión disponible con ese código para tu cuenta.
+
+Consulta SQL posterior
+id	abierta	estudiante_id	presente
+TU-18	0	E-101	1
+TU-18	0	E-102	0
+TU-19	1	E-103	0

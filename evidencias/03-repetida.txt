@@ -1,0 +1,31 @@
+Asistencia a tutorías
+
+El estudiante ya estaba registrado.
+
+Mis sesiones
+TU-18 · 2026-12-08
+TU-18 · 2026-12-08
+Introducción a PHP
+
+Sesión abierta
+
+Estudiantes habilitados
+E-101 · Ana Torres
+Presente
+E-102 · Luis Flores
+Sin marca
+Código de estudiante
+Marcar presente
+Listado de asistentes
+TU-18 · 2026-12-08
+
+Total de presentes: 1
+
+E-101 · Ana Torres
+Cerrar tutoría
+
+Consulta SQL posterior
+id	abierta	estudiante_id	presente
+TU-18	1	E-101	1
+TU-18	1	E-102	0
+TU-19	1	E-103	0
