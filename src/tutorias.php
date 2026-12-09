@@ -21,6 +21,23 @@ function actualizarSesion(PDO $db, int $tutor, string $sesion, string $accion, s
         if ($accion === 'cerrar') {
             consultar($db, 'UPDATE sesion_tutoria SET abierta = 0 WHERE id = ?', [$sesion]);
             $mensaje = 'Sesión cerrada. Puedes consultar la lista final.';
+        } elseif ($accion === 'anadir') {
+            $alumno = consultar($db, 'SELECT id FROM estudiante WHERE id = ?', [$codigo])->fetch();
+            if (!$alumno) {
+                throw new DomainException('El estudiante no existe.');
+            }
+            $fila = consultar($db, 'SELECT presente FROM participacion WHERE sesion_id = ? AND estudiante_id = ?', [$sesion, $codigo])->fetch();
+            if ($fila) {
+                throw new DomainException('El estudiante ya está en la lista.');
+            }
+            consultar($db, 'INSERT INTO participacion (sesion_id, estudiante_id, presente) VALUES (?, ?, 0)', [$sesion, $codigo]);
+            $mensaje = 'Estudiante añadido a la tutoría.';
+        } elseif ($accion === 'retirar') {
+            $borrado = consultar($db, 'DELETE FROM participacion WHERE sesion_id = ? AND estudiante_id = ? AND presente = 0', [$sesion, $codigo]);
+            if (!$borrado->rowCount()) {
+                throw new DomainException('Solo se puede retirar a un estudiante sin marca de esta lista.');
+            }
+            $mensaje = 'Estudiante retirado de la tutoría.';
         } elseif ($accion === 'marcar') {
             $fila = consultar($db, 'SELECT presente FROM participacion WHERE sesion_id = ? AND estudiante_id = ?', [$sesion, $codigo])->fetch();
             if (!$fila) {

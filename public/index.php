@@ -69,6 +69,9 @@ if (($usuario['rol'] ?? '') === 'tutor') {
     if ($actual) {
         $lista = consultar($db, 'SELECT e.id, u.nombre, p.presente FROM participacion p JOIN estudiante e ON e.id = p.estudiante_id JOIN usuario u ON u.id = e.usuario_id WHERE p.sesion_id = ? ORDER BY e.id', [$sesion])->fetchAll();
         $asistentes = array_filter($lista, fn($e) => $e['presente']);
+        if ($actual['abierta']) {
+            $disponibles = consultar($db, 'SELECT e.id, u.nombre FROM estudiante e JOIN usuario u ON u.id = e.usuario_id WHERE NOT EXISTS (SELECT 1 FROM participacion p WHERE p.sesion_id = ? AND p.estudiante_id = e.id) ORDER BY u.nombre, e.id', [$sesion])->fetchAll();
+        }
     }
 } elseif ($usuario) {
     $historial = consultar($db, 'SELECT s.id, s.tema, s.fecha, p.presente FROM participacion p JOIN sesion_tutoria s ON s.id = p.sesion_id JOIN estudiante e ON e.id = p.estudiante_id WHERE e.usuario_id = ? ORDER BY s.fecha DESC', [$usuario['id']])->fetchAll();

@@ -49,7 +49,11 @@
                     <h2><?= h($actual['tema']) ?></h2>
                     <span class="estado <?= $actual['abierta'] ? 'activo' : '' ?>">Sesión <?= $actual['abierta'] ? 'abierta' : 'cerrada' ?></span>
                 </div>
-                <p class="total">Total de presentes: <strong><?= count($asistentes) ?></strong></p>
+                <div class="balance">
+                    <p class="total">Total de presentes: <strong><?= count($asistentes) ?></strong></p>
+                    <small><?= count($lista) ?> habilitados · <?= count($lista) - count($asistentes) ?> sin marca</small>
+                    <progress aria-label="Asistencia registrada" max="<?= max(1, count($lista)) ?>" value="<?= count($asistentes) ?>"></progress>
+                </div>
             </section>
             <div class="paneles">
                 <section>
@@ -70,10 +74,37 @@
                         <?php foreach ($lista as $e): ?>
                             <li>
                                 <span><strong><?= h($e['nombre']) ?></strong><small><?= h($e['id']) ?></small></span>
-                                <span class="estado <?= $e['presente'] ? 'activo' : '' ?>"><?= $e['presente'] ? 'Presente' : 'Sin marca' ?></span>
+                                <div class="acciones-alumno">
+                                    <span class="estado <?= $e['presente'] ? 'activo' : '' ?>"><?= $e['presente'] ? 'Presente' : 'Sin marca' ?></span>
+                                    <?php if ($actual['abierta'] && !$e['presente']): ?>
+                                        <form method="post">
+                                            <input type="hidden" name="token" value="<?= h($_SESSION['token']) ?>">
+                                            <input type="hidden" name="sesion" value="<?= h($sesion) ?>">
+                                            <input type="hidden" name="estudiante" value="<?= h($e['id']) ?>">
+                                            <button name="accion" value="marcar" aria-label="Marcar presente a <?= h($e['nombre']) ?>">Marcar</button>
+                                            <button class="secundario" onclick="return confirm('¿Retirar a este estudiante de esta tutoría?')" name="accion" value="retirar" aria-label="Retirar a <?= h($e['nombre']) ?>">Retirar</button>
+                                        </form>
+                                    <?php endif ?>
+                                </div>
                             </li>
                         <?php endforeach ?>
                     </ul>
+                    <?php if ($actual['abierta'] && $disponibles): ?>
+                        <form method="post" class="incorporar">
+                            <input type="hidden" name="token" value="<?= h($_SESSION['token']) ?>">
+                            <input type="hidden" name="sesion" value="<?= h($sesion) ?>">
+                            <label for="alumno-disponible">Estudiante para añadir</label>
+                            <div class="registro">
+                                <select id="alumno-disponible" name="estudiante" required>
+                                    <option value="">Selecciona un estudiante</option>
+                                    <?php foreach ($disponibles as $e): ?>
+                                        <option value="<?= h($e['id']) ?>"><?= h($e['nombre'].' · '.$e['id']) ?></option>
+                                    <?php endforeach ?>
+                                </select>
+                                <button name="accion" value="anadir">Añadir</button>
+                            </div>
+                        </form>
+                    <?php endif ?>
                     <?php if ($actual['abierta']): ?>
                         <form method="post" onsubmit="return confirm('¿Cerrar esta tutoría? Se conservará el listado final.')">
                             <input type="hidden" name="token" value="<?= h($_SESSION['token']) ?>">

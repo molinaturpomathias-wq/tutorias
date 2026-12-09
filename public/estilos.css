@@ -37,3 +37,13 @@ li { border-bottom: 1px solid #e1e8ef; padding: 10px 0; }
     .paneles { grid-template-columns: 1fr; }
     .registro { flex-wrap: wrap; }
 }
+
+.acciones-alumno { display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: 6px; }
+.acciones-alumno button { padding: 4px 8px; font-size: .85rem; }
+.incorporar { margin-bottom: 16px; }
+.incorporar select { width: 100%; min-width: 0; border: 1px solid #7e94a8; border-radius: 8px; padding: 9px 11px; background: white; color: inherit; font: inherit; }
+.balance { min-width: 180px; }
+.balance small { margin-top: 5px; }
+.balance progress { display: block; width: 100%; height: 7px; margin-top: 6px; accent-color: #126360; }
+.resumen { border-top: 4px solid #216c70; }
+.acciones-alumno form { display: flex; gap: 4px; }
