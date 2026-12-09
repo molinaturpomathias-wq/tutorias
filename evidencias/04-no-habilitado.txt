@@ -5,7 +5,7 @@ El estudiante no está habilitado en esta sesión.
 Mis sesiones
 TU-18 · 2026-12-08
 TU-18 · 2026-12-08
-Introducción a PHP
+Taller de Programación
 Sesión abierta
 
 Total de presentes: 1
@@ -13,16 +13,16 @@ Total de presentes: 1
 Estudiantes habilitados
 Código de estudiante
 Marcar presente
-Ana Torres
+Mathias
 E-101
 Presente
-Luis Flores
+Roy
 E-102
 Sin marca
 Cerrar tutoría
 Listado de asistentes
 TU-18 · 2026-12-08
-Ana Torres
+Mathias
 E-101
 
 Consulta SQL posterior

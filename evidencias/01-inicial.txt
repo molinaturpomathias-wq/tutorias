@@ -2,7 +2,7 @@ Asistencia a tutorías
 Mis sesiones
 TU-18 · 2026-12-08
 TU-18 · 2026-12-08
-Introducción a PHP
+Taller de Programación
 Sesión abierta
 
 Total de presentes: 0
@@ -10,10 +10,10 @@ Total de presentes: 0
 Estudiantes habilitados
 Código de estudiante
 Marcar presente
-Ana Torres
+Mathias
 E-101
 Sin marca
-Luis Flores
+Roy
 E-102
 Sin marca
 Cerrar tutoría

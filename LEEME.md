@@ -16,15 +16,15 @@ Taller de Programación Web · IESTP Benjamín Franklin
 
 | Cuenta de práctica | Qué puedes ver |
 |---|---|
-| marco | TU-18, Introducción a PHP |
-| E-101 / E-102 | Registros propios de Ana o Luis en TU-18 |
-| E-103 | Registro de Rosa en TU-19 |
+| marco | TU-18, Taller de Programación |
+| E-101 / E-102 | Registros propios de Mathias o Roy en TU-18 |
+| E-103 | Registro de Gian en TU-19 |
 | elena | TU-19, Consultas en MySQL |
 
 Todas estas cuentas ficticias usan **Tutoria07**.
 
 ## Qué presentar primero
-El primer avance pide registrar una presencia (RF2) y verla en el listado (RF3). Entra como Marco, escribe E-101 y pulsa **Marcar presente**. Busca a Ana Torres en el listado inferior. Repite la operación y mira el total. Debe quedar en uno, con Luis sin marca. Prueba E-103 antes de cerrar. Para enseñar RF4, pulsa **Cerrar tutoría** al final. Para ver el resultado como Ana, sal e ingresa con E-101.
+El primer avance pide registrar una presencia (RF2) y verla en el listado (RF3). Entra como Marco, escribe E-101 y pulsa **Marcar presente**. Busca a Mathias en el listado inferior. Repite la operación y mira el total. Debe quedar en uno, con Roy sin marca. Prueba E-103 antes de cerrar. Para enseñar RF4, pulsa **Cerrar tutoría** al final. Para ver el resultado como Mathias, sal e ingresa con E-101.
 
 ## Cómo leer el programa
 - **public/index.php** recibe el formulario. Identifica la cuenta que inició sesión, comprueba el rol y manda los datos a la función que registra la asistencia.
@@ -35,7 +35,7 @@ El primer avance pide registrar una presencia (RF2) y verla en el listado (RF3).
 
 ## Tres preguntas para repasar
 1. **¿Qué diferencia hay entre habilitado y presente?** Estar habilitado significa tener un cupo en esa sesión. Estar presente significa que el tutor ya confirmó tu asistencia.
-2. **¿Por qué E-103 recibe un rechazo?** Rosa tiene cuenta y participa en TU-19. Cuando PHP la busca en TU-18, no encuentra una fila para esa combinación.
+2. **¿Por qué E-103 recibe un rechazo?** Gian tiene cuenta y participa en TU-19. Cuando PHP la busca en TU-18, no encuentra una fila para esa combinación.
 3. **¿Qué ocurre si Marco hace dos intentos al mismo tiempo?** La transacción reserva la sesión mientras comprueba y guarda el cambio. El segundo intento lee la marca actualizada y recibe el aviso de duplicado.
 
 ## Preparar el enlace Git

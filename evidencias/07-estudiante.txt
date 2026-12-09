@@ -1,6 +1,6 @@
 Asistencia a tutorías
 Mis registros
-Introducción a PHP
+Taller de Programación
 TU-18 · 2026-12-08
 Presente
 
